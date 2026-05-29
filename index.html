@@ -1,0 +1,1561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ===== SEO META ===== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BrightSmile Dental Care | Gentle, Modern Dentistry in Columbus, OH</title>
+<meta name="description" content="BrightSmile Dental Care in Columbus, OH offers gentle cosmetic &amp; family dentistry — cleanings, whitening, crowns, implants. New patients welcome. Book online!">
+<meta name="keywords" content="dentist Columbus OH, dental cleanings, teeth whitening, dental crowns, dental implants, family dentist, cosmetic dentistry, new patient special">
+<meta name="robots" content="index, follow">
+<meta name="author" content="BrightSmile Dental Care">
+<meta property="og:title" content="BrightSmile Dental Care – Modern Dentistry, Warm Smiles">
+<meta property="og:description" content="Expert cosmetic &amp; family dentistry in Columbus, OH. State-of-the-art care. New patients save $200!">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.brightsmilecolumbus.com">
+<meta property="og:image" content="https://picsum.photos/1200/630?random=1">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BrightSmile Dental Care | Columbus, OH">
+<meta name="twitter:description" content="Gentle, modern dentistry. New patients save $200!">
+<link rel="canonical" href="https://www.brightsmilecolumbus.com">
+
+<!-- ===== GOOGLE FONTS ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================
+   CSS RESET & BASE
+   ============================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --teal-900: #004d40;
+  --teal-700: #00695c;
+  --teal-600: #00897b;
+  --teal-500: #009688;
+  --teal-400: #26a69a;
+  --teal-200: #b2dfdb;
+  --teal-100: #e0f2f1;
+  --blue-50: #e8f4f8;
+  --blue-100: #d1ecf1;
+  --blue-200: #a8d8e8;
+  --white: #ffffff;
+  --gray-50: #f8fafc;
+  --gray-100: #f1f5f9;
+  --gray-200: #e2e8f0;
+  --gray-400: #94a3b8;
+  --gray-600: #475569;
+  --gray-700: #334155;
+  --gray-800: #1e293b;
+  --gray-900: #0f172a;
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.10);
+  --shadow-lg: 0 10px 30px rgba(0,0,0,0.12);
+  --shadow-xl: 0 20px 50px rgba(0,0,0,0.15);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--gray-800);
+  background: var(--white);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--teal-600); text-decoration: none; transition: color var(--transition); }
+a:hover { color: var(--teal-700); }
+ul { list-style: none; }
+.container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--gray-900);
+}
+
+.section-title {
+  font-size: clamp(1.75rem, 4.5vw, 2.75rem);
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--gray-600);
+  font-size: 1.05rem;
+  max-width: 640px;
+  margin: 0 auto 48px;
+}
+
+.accent-line {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--teal-400), var(--teal-600));
+  border-radius: 4px;
+  margin: 0 auto 16px;
+}
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 14px 32px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--teal-600), var(--teal-500));
+  color: var(--white);
+  box-shadow: 0 4px 14px rgba(0, 137, 123, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 137, 123, 0.45);
+  color: var(--white);
+}
+
+.btn-secondary {
+  background: var(--white);
+  color: var(--teal-700);
+  border: 2px solid var(--teal-400);
+}
+
+.btn-secondary:hover {
+  background: var(--teal-100);
+  transform: translateY(-2px);
+}
+
+.btn-lg {
+  padding: 18px 40px;
+  font-size: 1.1rem;
+}
+
+/* ============================================
+   NAVIGATION
+   ============================================ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--gray-200);
+  transition: all var(--transition);
+}
+
+.navbar.scrolled {
+  box-shadow: var(--shadow-sm);
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--teal-700);
+}
+
+.nav-logo svg { flex-shrink: 0; }
+
+.nav-logo span {
+  color: var(--gray-800);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links a {
+  color: var(--gray-700);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition);
+}
+
+.nav-links a:hover {
+  color: var(--teal-600);
+  background: var(--teal-100);
+}
+
+.nav-cta {
+  background: var(--teal-600) !important;
+  color: var(--white) !important;
+  padding: 10px 22px !important;
+  border-radius: 50px !important;
+  font-weight: 600 !important;
+}
+
+.nav-cta:hover {
+  background: var(--teal-700) !important;
+  color: var(--white) !important;
+}
+
+/* Hamburger */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 26px;
+  height: 2.5px;
+  background: var(--gray-800);
+  border-radius: 4px;
+  transition: all var(--transition);
+}
+
+.nav-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.nav-toggle.active span:nth-child(2) { opacity: 0; }
+.nav-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero {
+  padding: 140px 0 80px;
+  background: linear-gradient(135deg, var(--blue-50) 0%, var(--teal-100) 50%, var(--white) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0,137,123,0.06) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  margin-bottom: 16px;
+  line-height: 1.15;
+}
+
+.hero-content h1 span {
+  color: var(--teal-600);
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  color: var(--gray-600);
+  margin-bottom: 32px;
+  max-width: 520px;
+  line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-image {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+
+.hero-image img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+.hero-badge {
+  position: absolute;
+  bottom: -16px;
+  left: -16px;
+  background: var(--white);
+  padding: 16px 24px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-badge-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--teal-100);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--teal-700);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.hero-badge-text {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--gray-600);
+}
+
+.hero-badge-text strong {
+  display: block;
+  color: var(--gray-900);
+  font-size: 0.95rem;
+}
+
+/* ============================================
+   OFFER BANNER
+   ============================================ */
+.offer-banner {
+  background: linear-gradient(135deg, var(--teal-700), var(--teal-500));
+  padding: 56px 0;
+  text-align: center;
+  color: var(--white);
+}
+
+.offer-banner h2 {
+  color: var(--white);
+  font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+  margin-bottom: 12px;
+}
+
+.offer-banner p {
+  font-size: 1.05rem;
+  opacity: 0.9;
+  margin-bottom: 24px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.offer-banner .btn {
+  background: var(--white);
+  color: var(--teal-700);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+.offer-banner .btn:hover {
+  background: var(--gray-100);
+  transform: translateY(-2px);
+}
+
+.offer-highlights {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.offer-highlights span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.offer-highlights svg { flex-shrink: 0; }
+
+/* ============================================
+   SERVICES
+   ============================================ */
+.services {
+  padding: 90px 0;
+  background: var(--white);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+.service-card {
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  padding: 36px 28px;
+  text-align: center;
+  transition: all var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--teal-400), var(--teal-600));
+  transform: scaleX(0);
+  transition: transform var(--transition);
+  transform-origin: left;
+}
+
+.service-card:hover {
+  border-color: var(--teal-200);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.service-card:hover::before {
+  transform: scaleX(1);
+}
+
+.service-icon {
+  width: 64px;
+  height: 64px;
+  background: var(--teal-100);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 1.5rem;
+  transition: all var(--transition);
+}
+
+.service-card:hover .service-icon {
+  background: var(--teal-600);
+  color: var(--white);
+}
+
+.service-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 0.92rem;
+  color: var(--gray-600);
+  line-height: 1.7;
+}
+
+/* ============================================
+   ABOUT
+   ============================================ */
+.about {
+  padding: 90px 0;
+  background: var(--gray-50);
+}
+
+.about .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-image {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.about-image img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+}
+
+.about-content h2 {
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+.about-content .accent-line {
+  margin: 0 0 20px;
+}
+
+.about-content p {
+  color: var(--gray-600);
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 32px;
+}
+
+.about-stat {
+  text-align: center;
+  padding: 16px;
+  background: var(--white);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--gray-200);
+}
+
+.about-stat strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  color: var(--teal-600);
+  line-height: 1.2;
+}
+
+.about-stat span {
+  font-size: 0.82rem;
+  color: var(--gray-600);
+}
+
+/* ============================================
+   TESTIMONIALS
+   ============================================ */
+.testimonials {
+  padding: 90px 0;
+  background: var(--white);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+.testimonial-card {
+  background: var(--gray-50);
+  border-radius: var(--radius-md);
+  padding: 32px;
+  border: 1px solid var(--gray-200);
+  transition: all var(--transition);
+}
+
+.testimonial-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--teal-200);
+}
+
+.testimonial-stars {
+  color: #f59e0b;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.testimonial-card blockquote {
+  font-style: italic;
+  color: var(--gray-700);
+  line-height: 1.8;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.testimonial-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--teal-100);
+}
+
+.testimonial-author h4 {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.testimonial-author span {
+  font-size: 0.82rem;
+  color: var(--gray-600);
+}
+
+/* ============================================
+   CONTACT / HOURS
+   ============================================ */
+.contact {
+  padding: 90px 0;
+  background: var(--gray-50);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.contact-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.contact-detail {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.contact-detail-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--teal-100);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--teal-700);
+}
+
+.contact-detail h4 {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.contact-detail p, .contact-detail a {
+  font-size: 0.92rem;
+  color: var(--gray-600);
+}
+
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+.hours-table tr {
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.hours-table td {
+  padding: 10px 0;
+  font-size: 0.92rem;
+  color: var(--gray-700);
+}
+
+.hours-table td:last-child {
+  text-align: right;
+  font-weight: 500;
+}
+
+.hours-table .today td {
+  color: var(--teal-600);
+  font-weight: 600;
+}
+
+.contact-form {
+  background: var(--white);
+  padding: 40px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--gray-200);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-form h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.contact-form p {
+  font-size: 0.9rem;
+  color: var(--gray-600);
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--gray-700);
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid var(--gray-200);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--gray-800);
+  background: var(--white);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--teal-400);
+  box-shadow: 0 0 0 3px rgba(0, 137, 123, 0.12);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-success {
+  display: none;
+  text-align: center;
+  padding: 32px 16px;
+}
+
+.form-success.show {
+  display: block;
+}
+
+.form-success svg {
+  margin-bottom: 16px;
+}
+
+.form-success h4 {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.form-success p {
+  color: var(--gray-600);
+  font-size: 0.95rem;
+}
+
+/* ============================================
+   CTA BANNER (Pre-footer)
+   ============================================ */
+.cta-banner {
+  background: linear-gradient(135deg, var(--gray-900) 0%, #1a2a3a 100%);
+  padding: 72px 0;
+  text-align: center;
+  color: var(--white);
+}
+
+.cta-banner h2 {
+  color: var(--white);
+  font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+  margin-bottom: 12px;
+}
+
+.cta-banner p {
+  font-size: 1.05rem;
+  opacity: 0.85;
+  margin-bottom: 28px;
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-banner .btn {
+  background: var(--teal-500);
+  color: var(--white);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+}
+
+.cta-banner .btn:hover {
+  background: var(--teal-600);
+  transform: translateY(-2px);
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  background: var(--gray-900);
+  color: var(--gray-400);
+  padding: 48px 0 24px;
+  font-size: 0.88rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 32px;
+}
+
+.footer-brand h3 {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  color: var(--white);
+  margin-bottom: 12px;
+}
+
+.footer-brand p {
+  line-height: 1.8;
+  max-width: 320px;
+}
+
+.footer-col h4 {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footer-col a {
+  display: block;
+  color: var(--gray-400);
+  margin-bottom: 8px;
+  transition: color var(--transition);
+}
+
+.footer-col a:hover {
+  color: var(--teal-400);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-bottom a { color: var(--gray-400); }
+.footer-bottom a:hover { color: var(--teal-400); }
+
+/* ============================================
+   RESPONSIVE - TABLET & UNDER
+   ============================================ */
+@media (max-width: 992px) {
+  .hero .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .hero-content p {
+    margin: 0 auto 32px;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-image img {
+    height: 360px;
+  }
+
+  .about .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-image img {
+    height: 360px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+/* ============================================
+   RESPONSIVE - MOBILE
+   ============================================ */
+@media (max-width: 768px) {
+  .nav-links {
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.98);
+    backdrop-filter: blur(12px);
+    flex-direction: column;
+    padding: 24px 20px;
+    gap: 4px;
+    border-bottom: 1px solid var(--gray-200);
+    transform: translateY(-110%);
+    opacity: 0;
+    transition: all var(--transition);
+    pointer-events: none;
+  }
+
+  .nav-links.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .nav-links a {
+    padding: 14px 16px;
+    width: 100%;
+    text-align: center;
+    font-size: 1rem;
+  }
+
+  .nav-cta {
+    width: 100% !important;
+    text-align: center !important;
+    margin-top: 8px;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .hero {
+    padding: 120px 0 60px;
+  }
+
+  .hero-image img {
+    height: 280px;
+  }
+
+  .hero-badge {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    margin-top: -8px;
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .offer-highlights {
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image img {
+    height: 280px;
+  }
+
+  .about-stats {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    padding: 28px 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-brand p {
+    margin: 0 auto;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .about-stats {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <a href="#hero" class="nav-logo">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="18" cy="18" r="18" fill="#00897b"/>
+        <path d="M12 16C12 13.5 13.5 11 18 11C22.5 11 24 13.5 24 16"
+              stroke="white" stroke-width="2" stroke-linecap="round"/>
+        <path d="M12 20C12 22.5 13.5 25 18 25C22.5 25 24 22.5 24 20"
+              stroke="white" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="3" fill="white"/>
+      </svg>
+      Bright<span>Smile</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="#appointment" class="nav-cta">Book Now</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero" aria-label="Welcome to BrightSmile Dental Care">
+  <div class="container">
+    <div class="hero-content">
+      <h1>Your Smile, <span>Our Passion</span></h1>
+      <p>Experience gentle, modern dentistry in the heart of Columbus. From routine cleanings to life-changing smile makeovers — we treat every patient like family.</p>
+      <div class="hero-actions">
+        <a href="#appointment" class="btn btn-primary btn-lg">Schedule a Visit</a>
+        <a href="#services" class="btn btn-secondary btn-lg">Explore Services</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img
+        src="https://picsum.photos/seed/dentist-hero/600/450"
+        alt="BrightSmile Dental Care modern office with friendly dentist and patient"
+        loading="eager"
+      >
+      <div class="hero-badge">
+        <div class="hero-badge-icon">⭐</div>
+        <div class="hero-badge-text">
+          <strong>4.9 Stars</strong>
+          500+ Happy Patients
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEW PATIENT OFFER ===== -->
+<section class="offer-banner" id="offer" aria-label="New patient special offer">
+  <div class="container">
+    <h2>🦷 New Patient Special Offer</h2>
+    <p>Complete exam, cleaning, and digital X-rays — plus $200 off any cosmetic treatment when you mention this offer.</p>
+    <a href="#appointment" class="btn btn-lg">Claim This Offer →</a>
+    <div class="offer-highlights">
+      <span>
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="white" stroke-width="1.5"/><path d="M6 10L9 13L14 7" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Comprehensive Exam
+      </span>
+      <span>
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="white" stroke-width="1.5"/><path d="M6 10L9 13L14 7" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Professional Cleaning
+      </span>
+      <span>
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="white" stroke-width="1.5"/><path d="M6 10L9 13L14 7" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Digital X-Rays
+      </span>
+      <span>
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="white" stroke-width="1.5"/><path d="M6 10L9 13L14 7" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+        $200 Off Cosmetic
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services" aria-label="Our dental services">
+  <div class="container">
+    <div class="accent-line"></div>
+    <h2 class="section-title">Comprehensive Dental Care</h2>
+    <p class="section-subtitle">From preventive checkups to full smile restorations, we offer everything you need under one roof.</p>
+    <div class="services-grid">
+      <article class="service-card">
+        <div class="service-icon">🪥</div>
+        <h3>Cleanings &amp; Exams</h3>
+        <p>Professional cleanings, digital X-rays, and oral cancer screenings to keep your smile healthy. Recommended every six months.</p>
+      </article>
+      <article class="service-card">
+        <div class="service-icon">✨</div>
+        <h3>Teeth Whitening</h3>
+        <p>Professional-grade take-home kits and in-office Zoom whitening — up to 8 shades brighter in one visit. Safe, fast, and effective.</p>
+      </article>
+      <article class="service-card">
+        <div class="service-icon">🦷</div>
+        <h3>Dental Crowns</h3>
+        <p>Same-day CEREC crowns in a single appointment. Natural-looking porcelain that matches your smile perfectly. No temporary needed.</p>
+      </article>
+      <article class="service-card">
+        <div class="service-icon">🔧</div>
+        <h3>Dental Implants</h3>
+        <p>Permanent tooth replacement with titanium implants and custom crowns. Restore function, confidence, and your natural smile.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about" aria-label="About Dr. Sarah Mitchell">
+  <div class="container">
+    <div class="about-image">
+      <img
+        src="https://picsum.photos/seed/dentist-about/600/480"
+        alt="Dr. Sarah Mitchell, DDS — BrightSmile Dental Care"
+        loading="lazy"
+      >
+    </div>
+    <div class="about-content">
+      <div class="accent-line"></div>
+      <h2 class="section-title" style="text-align:left;">Meet Dr. Sarah Mitchell</h2>
+      <p>Dr. Sarah Mitchell, DDS, graduated with honors from The Ohio State University College of Dentistry and has been serving the Columbus community for over 12 years. She combines advanced training in cosmetic and restorative dentistry with a gentle, compassionate chairside manner.</p>
+      <p>Our practice uses the latest digital dentistry technology — including intraoral scanners, 3D CBCT imaging, and same-day CEREC crowns — so you get precise, comfortable care with fewer appointments.</p>
+      <p>Dr. Mitchell is a proud member of the American Dental Association, the Ohio Dental Association, and the Columbus Dental Society. She regularly attends continuing education courses to stay at the forefront of dental innovation.</p>
+      <div class="about-stats">
+        <div class="about-stat">
+          <strong>12+</strong>
+          <span>Years Experience</span>
+        </div>
+        <div class="about-stat">
+          <strong>5K+</strong>
+          <span>Patients Treated</span>
+        </div>
+        <div class="about-stat">
+          <strong>⭐⭐⭐⭐⭐</strong>
+          <span>4.9 Avg Rating</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials" id="testimonials" aria-label="Patient reviews">
+  <div class="container">
+    <div class="accent-line"></div>
+    <h2 class="section-title">What Our Patients Say</h2>
+    <p class="section-subtitle">Don't just take our word for it — hear from the Columbus families who trust us with their smiles.</p>
+    <div class="testimonials-grid">
+      <article class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <blockquote>"Dr. Mitchell made me feel so at ease. I was terrified of the dentist for years, but the whole team here is incredibly kind and gentle. My teeth have never looked better!"</blockquote>
+        <div class="testimonial-author">
+          <img
+            src="https://picsum.photos/seed/patient1/96/96"
+            alt="Jennifer K."
+            class="testimonial-avatar"
+            loading="lazy"
+          >
+          <div>
+            <h4>Jennifer K.</h4>
+            <span>Columbus, OH</span>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <blockquote>"I got the Zoom whitening done here and the results are incredible. My wedding photos turned out perfect. The staff was so professional and walked me through every step."</blockquote>
+        <div class="testimonial-author">
+          <img
+            src="https://picsum.photos/seed/patient2/96/96"
+            alt="Marcus T."
+            class="testimonial-avatar"
+            loading="lazy"
+          >
+          <div>
+            <h4>Marcus T.</h4>
+            <span>Dublin, OH</span>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <blockquote>"The same-day crown technology is amazing — walked in with a cracked tooth and walked out with a beautiful permanent crown in under two hours. Highly recommend."</blockquote>
+        <div class="testimonial-author">
+          <img
+            src="https://picsum.photos/seed/patient3/96/96"
+            alt="Linda R."
+            class="testimonial-avatar"
+            loading="lazy"
+          >
+          <div>
+            <h4>Linda R.</h4>
+            <span>Worthington, OH</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT / HOURS ===== -->
+<section class="contact" id="contact" aria-label="Office hours and contact information">
+  <div class="container">
+    <div class="accent-line"></div>
+    <h2 class="section-title">Visit Us</h2>
+    <p class="section-subtitle">We're conveniently located in the Brewery District. Same-day emergency appointments available.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Our Office</h3>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <h4>Address</h4>
+            <p>485 S High St, Suite 200<br>Columbus, OH 43215</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.8 12.8 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.8 12.8 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:+16145551234">(614) 555-1234</a>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:hello@brightsmilecolumbus.com">hello@brightsmilecolumbus.com</a>
+          </div>
+        </div>
+
+        <h3 style="margin-top:32px;">Office Hours</h3>
+        <table class="hours-table" role="table" aria-label="Office hours">
+          <tbody>
+            <tr><td>Monday – Thursday</td><td>8:00 AM – 5:00 PM</td></tr>
+            <tr><td>Friday</td><td>8:00 AM – 2:00 PM</td></tr>
+            <tr class="today"><td>Saturday</td><td>9:00 AM – 1:00 PM</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Request Appointment Form -->
+      <div class="contact-form" id="appointment">
+        <h3>Request an Appointment</h3>
+        <p>Fill out the form below and we'll confirm your visit within 24 hours.</p>
+
+        <div class="form-success" id="formSuccess">
+          <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+            <circle cx="28" cy="28" r="27" fill="#e0f2f1" stroke="#00897b" stroke-width="2"/>
+            <path d="M18 28L25 35L38 21" stroke="#00897b" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <h4>Thanks, {{name}}!</h4>
+          <p>We received your request and will reach out within 24 hours to confirm your appointment.</p>
+        </div>
+
+        <form id="appointmentForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" required autocomplete="given-name" placeholder="Jane">
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" required autocomplete="family-name" placeholder="Doe">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="jane@example.com">
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="(614) 555-1234">
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option value="">Select a service...</option>
+              <option value="cleaning">Cleaning &amp; Exam</option>
+              <option value="whitening">Teeth Whitening</option>
+              <option value="crown">Dental Crown</option>
+              <option value="implant">Dental Implant</option>
+              <option value="other">Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Special Requests or Notes</label>
+            <textarea id="message" name="message" placeholder="Preferred dates/times, insurance info, etc."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">
+            Book Appointment
+          </button>
+          <p style="font-size:0.78rem;color:var(--gray-400);text-align:center;margin-top:12px;">
+            We respect your privacy. Your information will never be shared.
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA BANNER ===== -->
+<section class="cta-banner" aria-label="Ready for your best smile?">
+  <div class="container">
+    <h2>Ready for Your Best Smile Yet?</h2>
+    <p>Join thousands of Columbus families who trust BrightSmile for their dental care. New patients always welcome.</p>
+    <a href="#appointment" class="btn btn-lg">Book Your Visit Today →</a>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>✨ BrightSmile Dental Care</h3>
+        <p>Gentle, modern dentistry for the whole family. Serving Columbus, OH with compassion and clinical excellence since 2012.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#services">Services</a>
+        <a href="#about">About Us</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#services">Cleanings &amp; Exams</a>
+        <a href="#services">Teeth Whitening</a>
+        <a href="#services">Dental Crowns</a>
+        <a href="#services">Dental Implants</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+16145551234">(614) 555-1234</a>
+        <a href="mailto:hello@brightsmilecolumbus.com">Email Us</a>
+        <a href="#contact">485 S High St, Columbus</a>
+        <a href="#appointment">Book Online</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 BrightSmile Dental Care. All rights reserved.</span>
+      <span>
+        <a href="#">Privacy Policy</a> &middot;
+        <a href="#">HIPAA Notice</a> &middot;
+        <a href="#">Accessibility</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+(function() {
+  'use strict';
+
+  // ---- MOBILE NAV ----
+  const toggleBtn = document.getElementById('navToggle');
+  const navLinks  = document.getElementById('navLinks');
+
+  if (toggleBtn && navLinks) {
+    toggleBtn.addEventListener('click', function() {
+      const isOpen = navLinks.classList.toggle('open');
+      toggleBtn.classList.toggle('active');
+      toggleBtn.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close nav on link click (mobile)
+    navLinks.querySelectorAll('a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        navLinks.classList.remove('open');
+        toggleBtn.classList.remove('active');
+        toggleBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Close nav on Escape
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+        navLinks.classList.remove('open');
+        toggleBtn.classList.remove('active');
+        toggleBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  // ---- NAVBAR SCROLL SHADOW ----
+  const navbar = document.getElementById('navbar');
+  let ticking = false;
+
+  window.addEventListener('scroll', function() {
+    if (!ticking) {
+      window.requestAnimationFrame(function() {
+        if (window.scrollY > 20) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+        ticking = false;
+      });
+      ticking = true;
+    }
+  });
+
+  // ---- HIGHLIGHT TODAY IN HOURS TABLE ----
+  const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  const todayName = days[new Date().getDay()];
+  document.querySelectorAll('.hours-table tr').forEach(function(row) {
+    if (row.textContent.trim().startsWith(todayName)) {
+      row.classList.add('today');
+    }
+  });
+
+  // ---- APPOINTMENT FORM ----
+  const form         = document.getElementById('appointmentForm');
+  const formSuccess  = document.getElementById('formSuccess');
+
+  if (form) {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      // Basic validation
+      const firstName = document.getElementById('firstName').value.trim();
+      const lastName  = document.getElementById('lastName').value.trim();
+      const email     = document.getElementById('email').value.trim();
+      const phone     = document.getElementById('phone').value.trim();
+
+      if (!firstName || !lastName || !email || !phone) {
+        // Highlight empty required fields
+        form.querySelectorAll('[required]').forEach(function(field) {
+          if (!field.value.trim()) {
+            field.style.borderColor = '#ef4444';
+            field.addEventListener('input', function handler() {
+              field.style.borderColor = '';
+              field.removeEventListener('input', handler);
+            }, { once: true });
+          }
+        });
+        return;
+      }
+
+      // Success simulation
+      formSuccess.querySelector('h4').textContent =
+        'Thanks, ' + firstName + '!';
+
+      form.style.display = 'none';
+      formSuccess.classList.add('show');
+
+      // Scroll to show success message
+      formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  }
+
+  // ---- SMOOTH SCROLL FOR ANCHOR LINKS (fallback) ----
+  document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+    anchor.addEventListener('click', function(e) {
+      const targetId = this.getAttribute('href');
+      if (targetId === '#') return;
+      const target = document.querySelector(targetId);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+})();
+</script>
+
+</body>
+</html>
